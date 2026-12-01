@@ -1,9 +1,9 @@
 {
-  "versionCode": 90,
-  "versionName": "0.11.7",
-  "sha256": "ee70ed35e9ad488078b706897da27efe6f23442c34ad38e95f84296b41178347",
+  "versionCode": 91,
+  "versionName": "0.11.8",
+  "sha256": "4976664c7b52dfa07402aab7798624efd6122f3847b7e31d51573fd0cb646ded",
   "size": 3033591,
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/Tipuck/bondio-updates/main/apk/Bondio-0.11.7.apk",
-  "notes": "Единый формат результата счёта и позиции: суммы и проценты сохраняют сотые, тысячи разделены пробелами. Корректные знаки и крупный шрифт."
+  "apkUrl": "https://raw.githubusercontent.com/Tipuck/bondio-updates/main/apk/Bondio-0.11.8.apk",
+  "notes": "Рост капитала: своя стартовая сумма при текущей доходности портфеля, возврат к сумме счёта. В каждом месяце отдельно показан доход без пополнений."
 }
