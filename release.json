@@ -1,9 +1,9 @@
 {
-  "versionCode": 91,
-  "versionName": "0.11.8",
-  "sha256": "4976664c7b52dfa07402aab7798624efd6122f3847b7e31d51573fd0cb646ded",
-  "size": 3033591,
+  "versionCode": 92,
+  "versionName": "0.11.9",
+  "sha256": "9b1a692ee94e5d97a58e35101e30b0b505381d0420190fef32b848b5178f6dad",
+  "size": 3058279,
   "minSdk": 26,
-  "apkUrl": "https://raw.githubusercontent.com/Tipuck/bondio-updates/main/apk/Bondio-0.11.8.apk",
-  "notes": "Рост капитала: своя стартовая сумма при текущей доходности портфеля, возврат к сумме счёта. В каждом месяце отдельно показан доход без пополнений."
+  "apkUrl": "https://raw.githubusercontent.com/Tipuck/bondio-updates/main/apk/Bondio-0.11.9.apk",
+  "notes": "Виджеты: стоимость счёта и результат в ₽ и %. Переключение «За день / За всё время» с отдельным выбором для каждого виджета. Обновлены превью."
 }
